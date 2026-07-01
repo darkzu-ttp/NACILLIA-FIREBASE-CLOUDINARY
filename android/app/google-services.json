@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "120959232701",
+    "project_id": "fir-nacilla",
+    "storage_bucket": "fir-nacilla.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:120959232701:android:8dcd8eb911feec3874e5d4",
+        "android_client_info": {
+          "package_name": "com.example.firebase_crud"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnJoV6FnRy5pni2sKR3NIXaGN_ZKIRyvg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
