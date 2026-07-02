@@ -12,7 +12,12 @@
           "package_name": "com.example.firebase_crud"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "120959232701-o0abhekra9310qpp48jlgp8chc1knf03.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
           "current_key": "AIzaSyDnJoV6FnRy5pni2sKR3NIXaGN_ZKIRyvg"
@@ -20,7 +25,12 @@
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "120959232701-o0abhekra9310qpp48jlgp8chc1knf03.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
         }
       }
     }

@@ -6,6 +6,7 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import '../models/product_model.dart';
+import '../services/auth_service.dart';
 import '../services/firestore_service.dart';
 import '../utils/constants.dart';
 import '../widgets/custom_button.dart';
@@ -15,6 +16,7 @@ import '../widgets/loading_widget.dart';
 import '../widgets/product_card.dart';
 import '../widgets/search_bar_widget.dart';
 import 'add_edit_screen.dart';
+import 'login_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({
@@ -138,6 +140,16 @@ class _HomeScreenState extends State<HomeScreen>
         showAppSnackBar(context, 'Error: $e', type: SnackBarType.error);
       }
     }
+  }
+
+  // ── Logout ───────────────────────────────────────────────
+  Future<void> _logout() async {
+    await AuthService().signOut();
+    if (!mounted) return;
+    Navigator.pushReplacement(
+      context,
+      MaterialPageRoute(builder: (context) => const LoginPage()),
+    );
   }
 
   // ── Build ────────────────────────────────────────────────
@@ -273,6 +285,9 @@ class _HomeScreenState extends State<HomeScreen>
           case 'about':
             _showAboutDialog();
             break;
+          case 'logout':
+            _logout();
+            break;
         }
       },
       itemBuilder: (_) => [
@@ -346,6 +361,15 @@ class _HomeScreenState extends State<HomeScreen>
           child: _MenuRow(
             icon: Icons.info_outline_rounded,
             label: 'About',
+          ),
+        ),
+        const PopupMenuDivider(),
+        // ── Logout ─────────────────────────────
+        const PopupMenuItem(
+          value: 'logout',
+          child: _MenuRow(
+            icon: Icons.logout_rounded,
+            label: 'Logout',
           ),
         ),
       ],
