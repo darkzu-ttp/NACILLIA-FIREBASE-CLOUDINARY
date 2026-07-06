@@ -7,6 +7,6 @@ import 'package:firebase_crud/main.dart';
 void main() {
   testWidgets('InventoryApp smoke test', (WidgetTester tester) async {
     // Build the app and trigger a frame.
-    await tester.pumpWidget(const InventoryApp());
+    await tester.pumpWidget(const MyApp());
   });
 }

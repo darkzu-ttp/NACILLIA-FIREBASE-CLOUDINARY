@@ -4,6 +4,7 @@ plugins {
     id("com.google.gms.google-services")
     id("dev.flutter.flutter-gradle-plugin")
 }
+
 android {
     namespace = "com.example.firebase_crud"
     compileSdk = flutter.compileSdkVersion
@@ -11,7 +12,7 @@ android {
 
     defaultConfig {
         applicationId = "com.example.firebase_crud"
-        minSdk = 23
+        minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
         versionName = flutter.versionName
@@ -20,10 +21,6 @@ android {
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
-    }
-
-    kotlin {
-        jvmToolchain(17)
     }
 
     buildTypes {
